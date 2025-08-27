@@ -928,7 +928,7 @@ export default function VehiclesPage() {
             </div>
           </div>
           <div className="text-right">
-            <div className="text-2xl font-bold">${vehicle.price}</div>
+            <div className="text-2xl font-bold">{vehicle.price}</div>
             <div className="text-sm text-muted-foreground">per day</div>
           </div>
         </div>
@@ -1064,7 +1064,7 @@ export default function VehiclesPage() {
                           {vehicle.year} • {vehicle.mileage} miles
                         </div>
                       </TableCell>
-                      <TableCell className="font-medium">${vehicle.price}/day</TableCell>
+                      <TableCell className="font-medium">{vehicle.price}/day</TableCell>
                       <TableCell>
                         <div className="flex items-center gap-1">
                           <Star className="h-4 w-4 fill-green-600 text-green-600" />

@@ -207,9 +207,9 @@ const Contact = () => {
                   <div>
                     <h3 className={`text-lg font-semibold mb-2 ${darkMode ? 'text-white' : 'text-gray-900'}`}>Address</h3>
                     <p className={darkMode ? 'text-gray-300' : 'text-gray-600'}>
-                      123 Luxury Avenue<br />
+                      TheNixus<br />
                       Premium District<br />
-                      New York, NY 10001
+                      NASTP, Rawalpindi
                     </p>
                   </div>
                 </div>
@@ -224,7 +224,7 @@ const Contact = () => {
                   <div>
                     <h3 className={`text-lg font-semibold mb-2 ${darkMode ? 'text-white' : 'text-gray-900'}`}>Phone</h3>
                     <p className={darkMode ? 'text-gray-300' : 'text-gray-600'}>
-                      +1 (555) 123-4567<br />
+                      +92 308 1124205 <br />
                       <span className="text-sm">Available 24/7</span>
                     </p>
                   </div>

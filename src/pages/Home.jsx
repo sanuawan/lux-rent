@@ -319,9 +319,6 @@ const Home = () => {
       </section>
 
 
-
-
-
       {/* Newsletter Section */}
       <section className="py-20 bg-gradient-to-br from-teal-700 to-teal-500 text-white">
         <div className="container mx-auto px-4 text-center">

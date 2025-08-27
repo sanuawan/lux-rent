@@ -62,8 +62,8 @@ const Footer = () => {
           <div>
             <h3 className="text-lg font-semibold mb-4">Contact Info</h3>
             <div className="space-y-2 text-gray-300">
-              <p>📍 123 Luxury Avenue, Premium District</p>
-              <p>📞 +1 (555) 123-4567</p>
+              <p>📍 TheNxus Luxury Avenue, NASTP Rawalpindi</p>
+              <p>📞 +92 308 1124205</p>
               <p>✉️ info@luxestay.com</p>
             </div>
           </div>

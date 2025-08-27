@@ -895,7 +895,7 @@ export default function PropertiesPage() {
                         </div>
                       </div>
                       <div className="text-right">
-                        <div className="text-2xl font-bold">${property.price}</div>
+                        <div className="text-2xl font-bold">{property.price}</div>
                         <div className="text-sm text-muted-foreground">per night</div>
                       </div>
                     </div>
@@ -1026,7 +1026,7 @@ export default function PropertiesPage() {
                           {property.bedrooms}bd • {property.bathrooms}ba
                         </div>
                       </TableCell>
-                      <TableCell className="font-medium">${property.price}/night</TableCell>
+                      <TableCell className="font-medium">{property.price}/night</TableCell>
                       <TableCell>
                         <div className="flex items-center gap-1">
                           <Star className="h-4 w-4 fill-[#016F64] text-[#016F64]" />

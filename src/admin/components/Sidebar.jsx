@@ -18,7 +18,7 @@ export default function Sidebar() {
   const handleLogout = () => {
     // 👇 yahan logout ka logic lagana hoga (firebase/auth ya jo use kar rahe ho)
     console.log("Logging out...");
-    navigate("/login");
+    navigate("/auth");
   };
 
   return (
