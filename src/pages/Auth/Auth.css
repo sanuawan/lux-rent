@@ -1,0 +1,179 @@
+/* Wrapper centers content and limits width */
+.auth-wrapper {
+  width: 800px;
+  height: 500px;
+  margin: 2rem auto;
+  position: relative;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #fff;
+}
+
+/* Container flex row, will reverse for register */
+.auth-container {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+/* Teal D-shaped side */
+.teal-side {
+  flex: 1;
+  background: linear-gradient(135deg, #02958C 0%, #016B64 100%);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+  position: relative;
+  z-index: 2;
+}
+
+/* Teal area curve left side (register mode) */
+.teal-side.left-shape {
+  clip-path: polygon(0 0, 85% 0, 100% 100%, 0% 100%);
+}
+
+/* Teal area curve right side (login mode) */
+.teal-side.right-shape {
+  clip-path: polygon(15% 0, 100% 0, 100% 100%, 0 100%);
+}
+
+/* Form side */
+.form-side {
+  flex: 1;
+  padding: 2rem 3rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: #f7f7f7;
+  z-index: 1;
+}
+
+.form-side h2 {
+  text-align: center;
+  font-weight: 700;
+  font-size: 1.8rem;
+  color: #333;
+  margin-bottom: 1.5rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.teal-side h1 {
+  font-size: 2.2rem;
+  line-height: 1.2;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.teal-side p {
+  font-size: 1.1rem;
+  line-height: 1.4;
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.switch-btn {
+  background: transparent;
+  border: 2px solid white;
+  color: white;
+  padding: 10px 28px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.switch-btn:hover {
+  background: rgba(255, 255, 255, 0.15);
+  transform: translateY(-2px);
+}
+
+form {
+  width: 100%;
+}
+
+.form-input {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 1rem;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 1rem;
+  transition: border 0.3s ease;
+}
+
+.form-input:focus {
+  border-color: #02958C;
+  outline: none;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 12px;
+  background: #02958C;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.submit-btn:hover {
+  background: #016B64;
+  transform: translateY(-2px);
+}
+
+.forgot-password {
+  text-align: right;
+  margin: 0.5rem 0 1.5rem;
+}
+
+.forgot-password a {
+  color: #666;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: color 0.3s ease;
+}
+
+.forgot-password a:hover {
+  color: #02958C;
+}
+.auth-error {
+  color: #ff4d4f;
+  background-color: #fff2f0;
+  border: 1px solid #ffccc7;
+  padding: 10px;
+  border-radius: 4px;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .auth-wrapper {
+    width: 90%;
+    height: auto;
+    margin: 1rem auto;
+  }
+  
+  .auth-container {
+    flex-direction: column;
+  }
+  
+  .teal-side {
+    clip-path: none !important;
+    padding: 1.5rem;
+  }
+  
+  .form-side {
+    padding: 1.5rem;
+  }
+}
